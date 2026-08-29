@@ -35,10 +35,10 @@ Building performant, scalable, and production-ready mobile applications with Flu
 * 🔄 CI/CD Workflows
 * 🌿 Git & GitHub
 
-## Tools ,Frameworks , Languages , Techs
+## Tools ,Frameworks , Languages, Techs ....
 
 <p>
-  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,supabase,androidstudio,vscode,git,github,figma" />
+  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,supabase,androidstudio,vscode,git,github,figma,go" />
 </p>
 
 ---
