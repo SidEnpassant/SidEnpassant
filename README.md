@@ -1,6 +1,7 @@
 ## Hi there 👋
 # Siddhes Das
 
+https://siddhesdas.in
 Flutter Developer
 
 Building performant, scalable, and production-ready mobile applications with Flutter.
@@ -38,7 +39,7 @@ Building performant, scalable, and production-ready mobile applications with Flu
 ## Tools ,Frameworks , Languages, Techs ....
 
 <p>
-  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,supabase,androidstudio,vscode,git,github,figma,go,kotlin" />
+  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,supabase,androidstudio,vscode,git,github,figma,go,kotlin,swift,android,ios" />
 </p>
 
 ---
