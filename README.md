@@ -10,33 +10,37 @@ https://siddhesdas.in
 
 ## Expertise
 
-* 📱 Flutter & Dart
-* 🌐 Cross-Platform Mobile Development
-* 🏗️ Clean Architecture
-* 🔄 State Management (BLoC, Riverpod, Provider, GetX)
-* 🔌 REST API Integration
-* 🔥 Firebase
-* ⚡ Supabase
-* 🔐 Authentication & Authorization
-* 💾 Local Storage & Offline-First Apps
-* 🔔 Push Notifications
-* 💳 Payment Gateway Integration
-* 🤖 AI Integration
-* 🚀 Performance Optimization
-* 🧠 Memory Leak Detection & Fixes
-* 📐 Responsive UI Development
-* 🎨 Material Design 3
-* 📦 App Store & Play Store Deployment
+- Flutter & Dart
+- Cross-Platform Mobile Development
+- Clean Architecture
+- State Management (BLoC, Riverpod, Provider, GetX)
+- REST API Integration
+- Firebase
+- Supabase
+- Authentication & Authorization
+- Local Storage & Offline-First Applications
+- Push Notifications
+- Payment Gateway Integration
+- AI Integration
+- Performance Optimization
+- Memory Leak Detection & Resolution
+- Responsive UI Development
+- Material Design 3
+- App Store & Play Store Deployment
 
 ## Development Practices
 
-* 🏛️ Scalable Architecture
-* 📂 Feature-Based Project Structure
-* 📏 SOLID Principles
-* 👀 Code Review & Refactoring
-* 🐞 Testing & Debugging
-* 🔄 CI/CD Workflows
-* 🌿 Git & GitHub
+- Scalable Application Architecture
+- Feature-Based Project Structure
+- SOLID Principles
+- Code Review & Refactoring
+- Testing & Debugging
+- CI/CD Workflows
+- Version Control (Git & GitHub)
+
+
+
+
 
 ## Tools ,Frameworks , Languages, Techs ....
 
